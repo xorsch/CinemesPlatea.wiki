@@ -2,6 +2,7 @@
 
 ## Programacio html
 - https://blog.hubspot.es/website/efecto-parallax Efecte parallax.
+- https://tutorials-warehouse.blogspot.com/2023/01/make-simple-parallax-scrolling-effect.html web amb tutorial per fer el codi parallax
 - https://www.w3.org/TR/2014/REC-html5-20141028/ Especificació html5.
 - https://www.w3schools.com/ La ""escola no oficial de w3"", però és útil.
 
