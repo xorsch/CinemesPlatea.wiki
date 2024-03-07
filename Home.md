@@ -7,3 +7,5 @@
 - https://www.w3schools.com/ si perds el cap i necesites recordar quelcom
 - https://www.w3.org/TR/2014/REC-html5-20141028/ els programadors bons programen directament en codi màquina.
 - https://git-scm.com/downloads què el linus torvalds ens faci la feina. 
+
+_algunes faltes ortogràfiques estan fetes aposta. La gran majoria no, perdoneu la meva ignorància_
