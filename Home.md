@@ -1,12 +1,13 @@
-# Tenia una superwiki i tornala a refer
+# Recursos a internet per fer el projecte
 
 ## enllaços de cert interès
-- https://coolors.co/ Demostra'ls que els podries cremar les retines o perdre el gust per sempre.
-- https://www.flaticon.es/ Suposo que son icones gratis. Gra-tis. 
-- https://www.nerdfonts.com/ els nerds tenen tipografies guays.
-- https://www.w3schools.com/ si perds el cap i necesites recordar quelcom
-- https://www.w3.org/TR/2014/REC-html5-20141028/ els programadors bons programen directament en codi màquina.
-- https://git-scm.com/downloads què el linus torvalds ens faci la feina. 
-- https://www.reddit.com/r/HTML/ on hi ha gent que es defensa i d'altres que no.
+- https://blog.hubspot.es/website/efecto-parallax Efecte parallax
+- https://coolors.co/ Creació de paletes de colors.
+- https://www.flaticon.es/ Icones per muntar webs. 
+- https://www.nerdfonts.com/ Tipus de font ttf linux.
+- https://www.w3schools.com/ La ""escola no oficial de w3"", però útil
+- https://www.w3.org/TR/2014/REC-html5-20141028/ Especificación html5.
+- https://git-scm.com/downloads Pàgina web de git. 
+- https://www.reddit.com/r/HTML/ Un últim recurs.
 
-_algunes faltes ortogràfiques estan fetes aposta. La gran majoria no, perdoneu la meva ignorància_
+_faig moltes faltes d'ortografia, perdoneu la meva ignorància_
