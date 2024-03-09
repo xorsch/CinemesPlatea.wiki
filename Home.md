@@ -7,6 +7,14 @@
 - https://www.w3schools.com/ La ""escola no oficial de w3"", però és útil.
 - https://www.w3schools.com/html/html_examples.asp exemples de pàgines 'semàntiques'
 
+## Més documentació
+- https://dev.w3.org/html5/spec-LC/
+- https://developer.mozilla.org/es/
+
+## Articles
+- https://drafts.csswg.org/css-grid-1/#grid
+- https://www.kevinpowell.co/article/get-better-at-css/
+
 ## Per fer maquetes chorres 
 - https://coolors.co/ Creació de paletes de colors.
 - https://www.flaticon.es/ Icones per muntar webs. 
