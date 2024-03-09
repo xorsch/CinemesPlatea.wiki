@@ -1,0 +1,1 @@
+> _les faltes ortogràfiques són originals i creatives. No poseu limits a la imaginació_
