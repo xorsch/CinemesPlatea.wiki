@@ -26,6 +26,3 @@ Molts recursos per confondre a la gent.
 
 ## Última opció per consultar
 - https://www.reddit.com/r/HTML/ Un últim recurs.
-
-
-> _les faltes ortogràfiques són originals i creatives. No poseu limits a la imaginació_
